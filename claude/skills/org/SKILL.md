@@ -40,6 +40,11 @@ Keywords: `TODO(t) PROJ(p) WAIT(w@/!) | DONE(!) OBE(@)`. PROJ marks a
 hierarchical project; WAIT means blocked-but-not-stuck; OBE = overcome by
 events. Entering WAIT or OBE requires a logbook note explaining why.
 
+OBE records something that happened outside org and changed the context.
+Refinement inside org itself (a duplicate, an entry untangled or
+rewritten, a PROJ that turns out to be an area) is not an event: delete or
+rewrite the entry; git history keeps the old text.
+
 Heading shape:
 
     * TODO [#B] Do the thing                                        :@personal:easy:
@@ -95,10 +100,9 @@ Moving an entry to `maybe.org` strips its TODO/PROJ/WAIT keyword: maybe
 items are not commitments.
 
 A PROJ that turns out to be a standard kept up, never done, becomes an
-area: add it to `areas.org`, close the PROJ as OBE with the note "Became
-the area X (areas.org); its tasks stand alone", and archive it. Its open
-TODOs stand alone with an "Area: X (areas.org)." body line; its
-sub-PROJs become top-level PROJs.
+area: add it to `areas.org` and delete the PROJ. Its open TODOs stand
+alone with an "Area: X (areas.org)." body line; its sub-PROJs become
+top-level PROJs.
 
 Thinking-about entries are items not yet clarified. Give each new one a
 `Question: ...` body line naming what would settle it ("Worth an afternoon?
@@ -110,9 +114,8 @@ deferred), scope the existing entry DOWN to what got finished -- retitle it
 to match -- and close it. Capture the rest as a new entry that names the
 one it was split from.
 
-Duplicates: keep the older entry (by `Created on`) and mark the newer OBE
-with a note naming the one it duplicates. Copy any extra data (checklists,
-links, status) into the kept entry first. Exception: if the older one is a
+Duplicates: keep the older entry (by `Created on`) and delete the newer.
+Copy any extra data (checklists, links, status) into the kept entry first. Exception: if the older one is a
 husk and the newer holds the history, keep the newer and say so.
 
 ## Tasks vs projects
