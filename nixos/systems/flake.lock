@@ -133,11 +133,11 @@
         "tmux-src": "tmux-src"
       },
       "locked": {
-        "lastModified": 1793997758,
-        "narHash": "sha256-Y5iRJeoJix1pcPw0CcKvl7eKSrsTaO5SfTCL8vJmips=",
+        "lastModified": 1794310469,
+        "narHash": "sha256-MH++5gY3w/fZ4MftnIWDbCxPhfeGa9V3jRtrZzEOmC8=",
         "owner": "chreekat",
         "repo": "hat",
-        "rev": "2fd5f2fba48421aa13808634b656bb872f32fef1",
+        "rev": "9c66de04296cd8c5831a6b2f57f220de7389bf86",
         "type": "github"
       },
       "original": {
@@ -195,17 +195,17 @@
     },
     "nixpkgs-ghostty": {
       "locked": {
-        "lastModified": 1783224372,
-        "narHash": "sha256-8i/87eeoqiGE4yOTjwSA3Eh/ziJRQEmd/unYU+K27sk=",
+        "lastModified": 1794042290,
+        "narHash": "sha256-ziZn2PvCJE5JEEpqTdxXwJpPB+L3YqoCpTAMCzyaP3U=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "d407951447dcd00442e97087bf374aad70c04cea",
+        "rev": "f4a03c008967841f2a0b3cb7c436fc6fc31671f6",
         "type": "github"
       },
       "original": {
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "d407951447dcd00442e97087bf374aad70c04cea",
+        "rev": "f4a03c008967841f2a0b3cb7c436fc6fc31671f6",
         "type": "github"
       }
     },

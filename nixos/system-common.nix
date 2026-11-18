@@ -222,16 +222,6 @@ in
 
     printing.enable = true;
 
-    # Redshift + Geoclue
-    redshift = {
-        enable = true;
-        brightness.night = "0.97";
-        temperature = {
-          day = 6500;
-          night = 4000;
-        };
-    };
-
     syncthing = {
       enable = true;
       user = "b";
