@@ -15,6 +15,8 @@ Baseline rules for any Haskell work. These extend the rules in
 - Never pipe `cabal build` to 'head'. Cabal does not handle SIGPIPE properly.
   You CAN pipe it to 'tail', however.
 - Use four-space indent.
+- A new project uses the latest available language edition (e.g.
+  `default-language: GHC2024`) and `cabal-version` (e.g. 3.18).
 - Write qualified imports postpositive (`import Data.Map qualified as Map`),
   enabling `ImportQualifiedPost` in the cabal file's `default-extensions` if
   the language edition doesn't already. A project that writes them prepositive
