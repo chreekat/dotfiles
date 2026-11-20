@@ -15,6 +15,10 @@ Baseline rules for any Haskell work. These extend the rules in
 - Never pipe `cabal build` to 'head'. Cabal does not handle SIGPIPE properly.
   You CAN pipe it to 'tail', however.
 - Use four-space indent.
+- Write qualified imports postpositive (`import Data.Map qualified as Map`),
+  enabling `ImportQualifiedPost` in the cabal file's `default-extensions` if
+  the language edition doesn't already. A project that writes them prepositive
+  keeps doing so.
 - Use diff-minimizing whitespace.
 - Always work through cabal (or stack) with `cabal build`, `cabal run`, and
   `cabal test`. Avoid the habit of calling built binaries directly and running
