@@ -5,6 +5,9 @@ Baseline rules for any Haskell work. These extend the rules in
 
 - Always write shrinks for Arbitrary instances. If the type does not admit a
   good shrink, suggest how it could be modified to enable it.
+- Write test suites with `tasty` and its providers (`tasty-hunit`,
+  `tasty-quickcheck`, `tasty-golden`, ...), not `hspec`. A project already on
+  another framework keeps it; ask before migrating.
 - Do not improvise on version bounds. Use existing bounds if found in the
   project, otherwise ask me what they should be.
 - Do not use show or read for serializing or deserializing. They are only for
