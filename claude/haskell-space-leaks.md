@@ -206,6 +206,6 @@ A leak fixed without a guard comes back.
   committed baseline and a tolerance band → `Regressed` / `WithinBand` /
   `Improved`. The band and the baseline are the thing that turns a one-off hunt
   into a ratchet, and the classification logic tests without the RTS.
-- **Verify both directions at two sizes.** The bug-capture rule applies: the
+- **Verify both directions at two sizes.** As with any fix's test, the
   measurement must show the leak on the unfixed code and its absence on the fix,
   at N *and* at 4N — otherwise you've measured noise.

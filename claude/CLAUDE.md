@@ -179,6 +179,6 @@ in the current conversation.
   writing a benchmark or interpreting one's results.
 
 ## Testing rules:
-- For how tests earn their keep (behavior vs bug-capture tests,
-  synchronization, parallelizability, integration-test discipline), follow
+- For how tests earn their keep (test the library, not a harness; weighing
+  tests; synchronization, parallelizability, integration-test discipline), follow
   [testing.md](testing.md). Read it before writing or judging tests.
