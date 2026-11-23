@@ -138,6 +138,12 @@ BODY goes under the logbook drawer verbatim. Returns a marker at the entry."
     fill-column 100
     )
 
+; :BLOCKER: ids(...) links between unrelated entries. Optional so Emacs still
+; starts on a system built before nixos/mods/emacs.nix shipped it.
+(when (require 'org-edna nil t)
+  (org-edna-mode))
+(setq org-agenda-dim-blocked-tasks 'invisible)
+
 
 ; OBE = overcome by events
 ;
