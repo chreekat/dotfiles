@@ -151,9 +151,15 @@ without telling anyone. `Tickler.org` needs a real date to resurface on.
    2026-09-09`) so the user's untracked hand-edits aren't tangled with yours.
    Never mix the two in one commit. Repeat the check before every batch,
    not once per session: the user edits and saves between your turns.
-2. **Apply.** Make the edit per Edit mechanics below. No approval round:
+2. **Duplicate check** (new entries only). The user often forgets an
+   entry exists and captures it again. Grep the key words of each new
+   heading (and of its body's subject, not just the title's wording)
+   across the non-archive org files, archives too for recently closed
+   work. On a likely match, show it and ask whether to extend it, merge,
+   or capture anyway; with no match, capture without asking.
+3. **Apply.** Make the edit per Edit mechanics below. No approval round:
    the commit is the review.
-3. **Commit.** First re-run `git diff` on the files about to be staged and
+4. **Commit.** First re-run `git diff` on the files about to be staged and
    check it contains only your change — the user works in the same
    files live, and an edit they save mid-flow will otherwise ride into the
    commit unnoticed. If extra changes appear, surface them and commit them
@@ -161,10 +167,20 @@ without telling anyone. `Tickler.org` needs a real date to resurface on.
    per global git rules) and commit with a descriptive subject, e.g.
    `Capture dashboard secret rotation TODO`. One logical change per
    commit; a batch of captures from one conversation can share a commit.
-4. **Report.** State what was committed (hash + subject) and summarize
+5. **Report.** State what was committed (hash + subject) and summarize
    what went where, including any placement judgment calls.
 
 If the user wants something changed afterwards, make it a follow-up commit.
+
+## Duplicate sweep
+
+A weekly-review step: find entries across `todos.org`, `projects.org`,
+`Tickler.org`, `maybe.org`, `areas.org` and `thinking-about.org` that
+describe the same thing, even when worded differently (match subjects, PR
+and issue numbers, hostnames, people). Present each cluster with file and
+line, propose which to keep and what to fold in, and apply only what the
+user picks: merge into the survivor and delete the rest (refinement, not
+OBE; see Entry conventions).
 
 ## Edit mechanics
 
