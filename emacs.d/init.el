@@ -144,6 +144,14 @@ BODY goes under the logbook drawer verbatim. Returns a marker at the entry."
   (org-edna-mode))
 (setq org-agenda-dim-blocked-tasks 'invisible)
 
+(defun org-agenda-never-block-projects (mark entry)
+  "Mark ENTRY blocked as usual, unless it is a PROJ: open children are what keep
+a project moving, not what block it."
+  (if (equal (get-text-property 0 'todo-state entry) "PROJ")
+      entry
+    (funcall mark entry)))
+(advice-add 'org-agenda--mark-blocked-entry :around #'org-agenda-never-block-projects)
+
 
 ; OBE = overcome by events
 ;
