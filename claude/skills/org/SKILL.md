@@ -26,7 +26,7 @@ directory.
 | `projects.org` | `* PROJ` trees, some with nested `** TODO` children. |
 | `Tickler.org` | Date-driven items: SCHEDULED/DEADLINE, often with repeaters. |
 | `areas.org` | Areas of focus: standards kept up, never done. No TODOs; scanned in the weekly review for areas that need a project. |
-| `maybe.org` | Someday/maybe. |
+| `maybe.org` | Someday/maybe. Untagged entries are warm (skimmed weekly); `:cold:` ones get a quarterly review. New arrivals start warm. |
 | `thinking-about.org` | Open questions and musings, not tasks. |
 | `reference.org`, `books-to-read.org` | What they say. |
 | `archive/`, `*_archive` | Archived subtrees. Read-only for this skill. |
