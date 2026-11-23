@@ -170,7 +170,7 @@ BODY goes under the logbook drawer verbatim. Returns a marker at the entry."
                       ; non-exclusive attributes
                       ("cabal" . nil)
                       ("stackage" . nil)
-                      ("easy" . nil)
+                      ("cold" . ?C)
                       ("meatspace" . nil)
                       ("online" . nil)
                       ("pro_bono" . nil)
