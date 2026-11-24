@@ -47,6 +47,7 @@
         agenix.nixosModules.default
         ../mods/common.nix
         ../mods/amdgpu.nix
+        ../mods/android-dev.nix
         ../mods/beyboard.nix
         ../mods/centralapp.nix
         ../mods/desktop.nix
