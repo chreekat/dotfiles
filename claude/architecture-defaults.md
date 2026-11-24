@@ -34,8 +34,40 @@ Hard defaults for how new code should be shaped. These extend the rules in
 - Default to "parse, don't validate" at the boundary, and put policy choices
   (eviction, retry, fallback) where the business logic for that domain
   lives — usually not the leaf.
+- The boundary runs both ways. Text from outside (a peer's error message, a
+  title, a file name) that will be shown goes through one constructor that
+  makes it safe to show, and drawing code accepts only that type. Filtering
+  at each call site misses the next call site.
+
+## Lifecycles and concurrency
+
+- Anything with a life (a connection, a stream, a child process, a retry)
+  gets its states as a data type and a pure transition function:
+  `step :: State -> Event -> (State, [Effect])`. The thread around it only
+  turns I/O into events and performs effects. States that exist only as
+  where a thread happens to be in its control flow cannot be tested, and
+  their missing transitions cannot be seen.
+- Classify every way a thing can end with a total function: no wildcard that
+  maps "anything else" to a retry.
+- Retry policy lives in that state: a bound, a delay, and the rule that
+  restores the budget. A delay is an effect the shell performs. A loop that
+  retries until it works is a bug waiting for a peer that never works.
+- A thread's end is an event to its owner. Whoever starts a thread receives
+  how it ended, for every reason (return, any exception, cancellation), as a
+  value in the same queue as its other events, and decides what that means.
+  Never `withAsync worker $ \_ -> ...` with the worker's fate ignored, and
+  never a handler for one exception type around a thread nobody waits on.
+- Thread ownership is structural: a thread cannot exist without being
+  registered with its owner, and leaving the owner's scope ends it. A mutable
+  map of threads with a `finally` that cancels them is hand-wired cleanup.
 
 ## Testing
+
+- State an invariant of every pure function that builds a structure (a
+  frame, a layout, a merged state) and pin it with a property over arbitrary
+  inputs: "every wide cell has its second half in bounds", "the same events
+  in any legal order give the same state". Examples show that it worked
+  once.
 
 - Test pure business logic — decision functions, serialization roundtrips,
   state transitions, validation helpers — with unit and property tests. If a
