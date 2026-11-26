@@ -55,6 +55,8 @@ in the current conversation.
   leave them out of your commits unless I say otherwise.
 
 ## Documentation rules:
+- Use American English in everything you write: code, comments, docs,
+  commit messages, chat.
 - Comments explain BEHAVIOR; commit messages explain CHANGE. A fix's mechanism
   -- the race/bug it removes, why the old code was wrong -- lives ONLY in the
   commit message. The comment at the fixed site states just the invariant the
