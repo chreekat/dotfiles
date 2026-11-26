@@ -184,3 +184,21 @@ in the current conversation.
 - For how tests earn their keep (test the library, not a harness; weighing
   tests; synchronization, parallelizability, integration-test discipline), follow
   [testing.md](testing.md). Read it before writing or judging tests.
+
+## Review rules:
+- A review that only hunts correctness finds every corner case, and fixing
+  every one builds fragile machinery: locks, retries, state and special paths
+  that trade a known, rare, survivable failure for new ones nobody has seen,
+  and leave more dark corners for the next review. So weigh before fixing.
+- Rate each finding by how likely it is for the real users of this code and
+  how bad and how recoverable it is when it happens. Rate its fix by what it
+  adds: mechanisms, state, dependencies, code no test can reach, things to
+  keep in sync. Sort findings into: fix (likely or severe, and the fix is
+  small or simplifies), note (real but rare or mild, or the fix costs more
+  than the bug: put it on the backlog), drop (theoretical). Say which bucket
+  and why; ask before fixing anything in "note".
+- Prefer fixes that remove code or special cases over fixes that add them.
+- After a batch of fixes, review the batch as a whole for what it added,
+  not only each fix for correctness.
+- This decides WHETHER to fix. Once a bug is worth fixing, "solve the
+  general case" (Coding rules) decides how.
