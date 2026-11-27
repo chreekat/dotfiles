@@ -22,6 +22,11 @@ Baseline rules for any Haskell work. These extend the rules in
   the language edition doesn't already. A project that writes them prepositive
   keeps doing so.
 - Use diff-minimizing whitespace.
+- Keep `.hsc` files as small as possible: only what needs hsc2hs (`#{const}`,
+  `#{peek}`, `#{poke}`, `#{size}`, `#include`) goes in them, and the rest --
+  logic, types, foreign imports that need no header constants -- lives in
+  ordinary `.hs` modules. Formatters, HLS and other tooling don't handle
+  `.hsc` well, so code in it goes unformatted and half-checked.
 - Always work through cabal (or stack) with `cabal build`, `cabal run`, and
   `cabal test`. Avoid the habit of calling built binaries directly and running
   stale artifacts.
