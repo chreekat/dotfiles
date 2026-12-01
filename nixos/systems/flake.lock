@@ -112,11 +112,11 @@
         "nixpkgs": "nixpkgs_2"
       },
       "locked": {
-        "lastModified": 1789040640,
-        "narHash": "sha256-i4BybedVI+2vCOheKAX4YIrb7KELaEmTZBlzLQouxoU=",
+        "lastModified": 1795183232,
+        "narHash": "sha256-OARODndflX2HYP2BRIwzj0tZLWaQBgG84uGc/wRYC14=",
         "owner": "chreekat",
         "repo": "ghcid",
-        "rev": "d906f573662424a62e25f406399642dd55c0ab19",
+        "rev": "4d4fd6f4f27635c0236bd4f97a15d4ff3d7cb0c9",
         "type": "github"
       },
       "original": {
@@ -133,11 +133,11 @@
         "tmux-src": "tmux-src"
       },
       "locked": {
-        "lastModified": 1794310469,
-        "narHash": "sha256-MH++5gY3w/fZ4MftnIWDbCxPhfeGa9V3jRtrZzEOmC8=",
+        "lastModified": 1796128880,
+        "narHash": "sha256-yU4fy69xC4tiO9qZiw1gEDzBlv7/mQ0zMKYCrJ0YYxQ=",
         "owner": "chreekat",
         "repo": "hat",
-        "rev": "9c66de04296cd8c5831a6b2f57f220de7389bf86",
+        "rev": "b725ebe5ab024c11bc656aa9eec62570707103ad",
         "type": "github"
       },
       "original": {

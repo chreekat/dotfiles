@@ -2,7 +2,7 @@
 # agent's socket is advertised.
 export SSH_AUTH_SOCK="${XDG_RUNTIME_DIR:-/run/user/$(id -u)}/gcr/ssh"
 
-# User units that draw on the display (xss-lock, redshift, ...) need to see it.
+# User units that draw on the display (xss-lock, ...) need to see it.
 systemctl --user import-environment DISPLAY XAUTHORITY
 # Socket activation starts gcr's agent before any display exists, so restart it
 # once there is one.
