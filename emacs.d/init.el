@@ -190,7 +190,6 @@ a project moving, not what block it."
                       ("pro_bono" . nil)
                       ("productivity_tools" . nil)
                       ("reading_list" . nil)
-                      ("project_proposal" . nil)
                       ("accounting" . nil)
                       ))
 
