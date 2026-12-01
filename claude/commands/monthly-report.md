@@ -95,7 +95,17 @@ If no month is given, defaults to last month.
      and WAIT entries whose blocker the log or PR state shows is now on my
      side.
 
-7. Present the report organized **by contract**. For each contract, include:
+7. Review timedot accounts against the guidance in the "Billing categories"
+   entry of ~/Syncthing/PhoneFiles/org/reference.org. List the month's
+   accounts per contract and flag:
+   - activities not in its list, and listed activities that went unused
+   - the same subject booked under two activities (e.g. `admin:wiki` and
+     `ops:wiki`)
+   - accounts with no subject where one was clearly known
+   For each drift, recommend whether to fix the log (a slip) or the guidance
+   (practice has moved on and is better). Ask before changing either.
+
+8. Present the report organized **by contract**. For each contract, include:
    - **Issues**: Any invoicer check failures or missing tags that need fixing
    - **Gap analysis**: Both date-based gaps (from the script) and semantic gaps
      (commits that might represent unlogged work)
@@ -112,6 +122,7 @@ If no month is given, defaults to last month.
        work, and any tickler items coming due next month
    - **Waiting**: the two buckets from step 6, each item with its link and a
      one-line status (e.g. "approved, checks green -- merge it").
+   - **Category drift**: the findings from step 7.
 
 ## Notes
 
