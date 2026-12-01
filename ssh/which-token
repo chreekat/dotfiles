@@ -1,0 +1,11 @@
+#!/bin/sh
+# Name the attached FIDO token (nitro wins over yubi); fail if none is attached
+usb=$(lsusb)
+if echo "$usb" | grep -qi nitrokey; then
+    echo nitro
+elif echo "$usb" | grep -qi yubico; then
+    echo yubi
+else
+    echo "no FIDO token attached" >&2
+    exit 1
+fi

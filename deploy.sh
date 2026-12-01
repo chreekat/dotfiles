@@ -147,6 +147,7 @@ DOTS=(
     notmuch-config
     offlineimap
     offlineimaprc
+    ssh/which-token
     terminfo
     tmux
     tmux.conf
