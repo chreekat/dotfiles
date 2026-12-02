@@ -48,6 +48,7 @@
         ../mods/common.nix
         ../mods/amdgpu.nix
         ../mods/android-dev.nix
+        ../mods/arctis-pro-wireless.nix
         ../mods/beyboard.nix
         ../mods/centralapp.nix
         ../mods/desktop.nix
