@@ -55,6 +55,7 @@
         ../mods/dynamic-derivations.nix
         ../mods/freelance.nix
         ../mods/local-packages.nix
+        ../mods/logitech-receiver.nix
         ../mods/laptop.nix
         ../mods/p4.nix
         ../mods/security-key.nix
