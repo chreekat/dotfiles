@@ -58,6 +58,7 @@
         ../mods/p4.nix
         ../mods/security-key.nix
         ../mods/server-ssh.nix
+        ../mods/suspend-drain-log.nix
         ../mods/suspend-retry.nix
         ../mods/user-b.nix
         ../system-common.nix
