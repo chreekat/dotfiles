@@ -26,7 +26,7 @@ directory.
 | `projects.org` | `* PROJ` trees, some with nested `** TODO` children. |
 | `Tickler.org` | Date-driven items: SCHEDULED/DEADLINE, often with repeaters. |
 | `areas.org` | Areas of focus: standards kept up, never done. No TODOs; scanned in the weekly review for areas that need a project. |
-| `maybe.org` | Someday/maybe. Untagged entries are warm (skimmed weekly); `:cold:` ones get a quarterly review. New arrivals start warm. |
+| `maybe.org` | Someday/maybe. Untagged entries are warm (skimmed weekly); `:cold:` marks one to let go, archived at the next weekly review. New arrivals start warm. |
 | `thinking-about.org` | Open questions and musings, not tasks. |
 | `reference.org`, `books-to-read.org` | What they say. |
 | `archive/`, `*_archive` | Archived subtrees. Read-only for this skill. |
@@ -71,6 +71,9 @@ Heading shape:
 - Tag every entry explicitly, including children of already-tagged parents —
   the user tags manually and does not want to rely on tag inheritance, so
   entries stay self-contained when refiled.
+- Contexts rule: each context is its own world (billing, attention, often
+  its own sitting). In any list made for the user -- triage, review, audit
+  -- give each context tag its own group; never merge two into one bucket.
 - SCHEDULED/DEADLINE use active `<...>` timestamps and go on the line directly
   under the heading; repeaters like `++1m` are common in Tickler.org.
 - SCHEDULED is the user's hot list ("I mean to work on this soon"), not an
@@ -277,7 +280,9 @@ the answer is a standalone function in init.el (alongside
 `org-assign-ids-to-projects`) that the user can also run interactively —
 never tooling private to this skill. The user is not an Emacs/elisp expert: they review the
 committed org text, not the elisp, and explanations should be in terms of the
-resulting text, not Emacs internals.
+resulting text, not Emacs internals. Keep Emacs automation minimal: they
+would rather invest in their own org replacement ("orgr") than grow Emacs
+infrastructure.
 
 ## Landmines
 
