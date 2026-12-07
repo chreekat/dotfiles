@@ -249,9 +249,12 @@ Pick the mechanism by the kind of change:
     Call `(deactivate-mark)` and bind
     `org-loop-over-headlines-in-active-region` to nil around the edits,
     or apply with `emacs --batch`, which has no region.
-  - Deferred logbook notes (refile, state change) are written by
-    `post-command-hook`; run it after `org-refile` as well as `org-todo`,
-    or the note lands later in the user's session as a stray change.
+  - Deferred logbook notes (refile, state change, reschedule) are
+    written by `post-command-hook`; run it after every `org-refile`,
+    `org-todo` and `org-schedule`, or the note lands later in the
+    user's session as a stray change. Org holds only one pending note,
+    so a batch that runs the hook once at the end keeps just the last.
+  - `(org-priority 'remove)` drops a priority cookie; `?\s` errors.
   - To give an OBE/WAIT its required note non-interactively: after
     `org-todo` and `post-command-hook`, insert the text into the
     `*Org Note*` buffer and call `org-store-log-note` there.
