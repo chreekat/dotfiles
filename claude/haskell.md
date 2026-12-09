@@ -15,6 +15,15 @@ Baseline rules for any Haskell work. These extend the rules in
 - Never pipe `cabal build` to 'head'. Cabal does not handle SIGPIPE properly.
   You CAN pipe it to 'tail', however.
 - Use four-space indent.
+- Format with tilia. A new project gets a `tilia.toml` in its root:
+
+      indentation = 4
+      column-limit = 120
+      leading-commas = true
+      leading-arrows = true
+
+  and runs `tilia check` in CI and in a pre-commit hook, for fast feedback.
+  A project already on another formatter keeps it; ask before migrating.
 - A new project uses the latest available language edition (e.g.
   `default-language: GHC2024`) and `cabal-version` (e.g. 3.18).
 - Write qualified imports postpositive (`import Data.Map qualified as Map`),
