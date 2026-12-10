@@ -73,9 +73,6 @@ accept either the short id or the full id.
   repo's object store, so `main` resolves even though your branch was cut from
   the remote. This makes your fix build on the latest local work and cherry-pick
   cleanly.
-- **TDD:** write a failing test that specifies the fix *first*, then implement.
-  A new feature's failing test IS its spec; a bug fix's test must fail on the
-  old code and pass on the fix.
 - Follow all repo/global rules for this project: match its formatting and
   conventions, keep the build warning-free ("pre-existing" is not an excuse),
   use diff-minimizing whitespace, and drive everything through the project's

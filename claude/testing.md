@@ -34,8 +34,6 @@ scripted driver, a mock of our own module -- and end up testing the harness.
   whatever it asserts. Prefer few tests that each cover a distinct path. Prune
   or lighten one that duplicates coverage or ossifies a refactor; don't add one
   per message/variant when an existing test already covers the path.
-- A test that drives TDD is the spec: write it as one, not as a probe of the
-  implementation you're about to write.
 - A test for a bug fix must fail on the unfixed code and pass on the fix --
   check both directions. A regression guard can justify more weight (a heavier
   setup, a slower repro) than a spec test, since it pins something that
