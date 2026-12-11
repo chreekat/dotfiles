@@ -2,7 +2,11 @@
 {
   environment.systemPackages = [
     pkgs.brightnessctl # backlight setter
+    pkgs.ddcutil # external monitor control over DDC/CI
   ];
+
+  # Lets ddcutil reach monitors without root.
+  hardware.i2c.enable = true;
 
   # Allow the video group to change backlight brightness
   services.udev.extraRules = ''
@@ -49,6 +53,10 @@
   services.autorandr.enable = true;
   services.autorandr.matchEdid = true;
   services.autorandr.defaultTarget = "laptop";
+  # Hotplug events that arrive while this sleeps join the pending run instead
+  # of hitting the module's start limit, so a connector bounce settles into one
+  # run that sees the final state.
+  systemd.services.autorandr.serviceConfig.ExecStartPre = "${pkgs.coreutils}/bin/sleep 1.5";
   # Slightly overlaps with services.autorandr.matchEdid = true, but harmless and
   # probably safer. Putting it here ensures everybody gets it.
   environment.etc."xdg/autorandr/settings.ini".text = ''
