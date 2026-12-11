@@ -116,6 +116,12 @@ in
           # The external display drops its HPD line when it self-standbys during
           # lock, so X deconfigures it. Re-apply the profile once on unlock.
           ${pkgs.autorandr}/bin/autorandr --change
+
+          # Pull the shared desk monitor back from smilga onto HDMI-2. It only
+          # reads and writes its input source (VCP 0x60) under MCCS 2.2. A no-op
+          # away from that desk, where the monitor isn't found.
+          ${pkgs.ddcutil}/bin/ddcutil --sn UK02523044263 --mccs 2.2 \
+            setvcp 60 0x12 || true
         '';
       in
         "${lockerWrapper}";
