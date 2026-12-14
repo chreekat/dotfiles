@@ -1,11 +1,42 @@
 vim9script
 
+# Script-wide var to prevent multiple invocations stepping on each other.
+var buildJob: job
+
+def ExecTimestamper(): list<string>
+    const res = systemlist('cd ~/.vim; cabal exec -v0 log-timestamp', join(getline(1, '$'), "\n"))
+    if v:shell_error != 0
+        return []
+    endif
+    return res
+enddef
+
+def MkTimestamp(): list<string>
+    const res = ExecTimestamper()
+    if len(res) == 0
+        # Have to rebuild first
+        silent system('cd ~/.vim; cabal build log-timestamp')
+        return ExecTimestamper()
+    else
+        # Refresh the binary in the background
+        if job_status(buildJob) != 'run'
+            buildJob = job_start(['cabal', 'build', '-v0', 'log-timestamp'], {
+                cwd: expand('~/.vim'),
+                exit_cb: (_, status) => {
+                    if status != 0
+                        echomsg 'log-timestamp: background cabal build failed'
+                    endif
+                },
+            })
+        endif
+        return res
+    endif
+enddef
+
 def Timestamp()
     # Clear blank lines at end of file
     :%s/\n\+\%$//e
-    silent system('cd ~/.vim; cabal build log-timestamp')
-    const timestamp = systemlist('cd ~/.vim; cabal exec -v0 log-timestamp', join(getline(1, '$'), "\n"))
-    call append(line('$'), timestamp)
+    call append(line('$'), MkTimestamp())
     normal G
     startinsert!
 enddef
@@ -16,8 +47,6 @@ def FoldLevel(lnum: number): string
         return ">1"
     elseif line =~ '^\d\d\d\d-\d\d-\d\d'
         return ">2"
-    elseif line =~ '^\d\d:\d\d:'
-        return ">3"
     else
         return "="
     endif
