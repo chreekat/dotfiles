@@ -112,11 +112,11 @@
         "nixpkgs": "nixpkgs_2"
       },
       "locked": {
-        "lastModified": 1795183232,
-        "narHash": "sha256-OARODndflX2HYP2BRIwzj0tZLWaQBgG84uGc/wRYC14=",
+        "lastModified": 1795520150,
+        "narHash": "sha256-bApuC2yEIsf8+smZNK16P6fgU/X6bm5AVtNYTZXHFvo=",
         "owner": "chreekat",
         "repo": "ghcid",
-        "rev": "4d4fd6f4f27635c0236bd4f97a15d4ff3d7cb0c9",
+        "rev": "78fd2190e8f5f94a3d17d7f2605db23183d0efb2",
         "type": "github"
       },
       "original": {
@@ -133,11 +133,11 @@
         "tmux-src": "tmux-src"
       },
       "locked": {
-        "lastModified": 1796128880,
-        "narHash": "sha256-yU4fy69xC4tiO9qZiw1gEDzBlv7/mQ0zMKYCrJ0YYxQ=",
+        "lastModified": 1797237853,
+        "narHash": "sha256-MGBCoBKFqRg2oucYBBXvH3NWyrChBRih+VKfRwR8etg=",
         "owner": "chreekat",
         "repo": "hat",
-        "rev": "b725ebe5ab024c11bc656aa9eec62570707103ad",
+        "rev": "5fed8469b5dee058825b3af48d4ef33695b7f49d",
         "type": "github"
       },
       "original": {
@@ -211,11 +211,11 @@
     },
     "nixpkgs-kuusi": {
       "locked": {
-        "lastModified": 1793865203,
-        "narHash": "sha256-4D+5oPvxkOa6tTCWXi4jwRfmWhDXGRSrX4+eOTItLh0=",
-        "rev": "c56a87d8e41ce69bd2af57eb35dcc117a9dfca33",
+        "lastModified": 1796497007,
+        "narHash": "sha256-TrIgIRbebWgLXtGxWebQQ3+/421M7x6bwvyOfuLiz8o=",
+        "rev": "3c1b4aef12b6d7161428c0a4caf721a9ebc69277",
         "type": "tarball",
-        "url": "https://releases.nixos.org/nixos/26.05/nixos-26.05.13627.c56a87d8e41c/nixexprs.tar.zst"
+        "url": "https://releases.nixos.org/nixos/26.05/nixos-26.05.15675.3c1b4aef12b6/nixexprs.tar.zst"
       },
       "original": {
         "type": "tarball",
