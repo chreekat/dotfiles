@@ -21,8 +21,9 @@
   ];
 
   environment.systemPackages = [
-    (inputs.hat.packages.${pkgs.stdenv.hostPlatform.system}.hat.override { ghcDebug = true; })
+    (inputs.hat.packages.${pkgs.stdenv.hostPlatform.system}.hat.override { ghcDebug = true; heapProfile = true; })
     inputs."4h".packages.${pkgs.stdenv.hostPlatform.system}."4h"
     pkgs.haskellPackages.ghc-debug-brick
+    pkgs.haskellPackages.eventlog2html
   ];
 }
