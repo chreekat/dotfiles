@@ -4,6 +4,15 @@ let
     inherit (pkgs.stdenv.hostPlatform) system;
     config.allowUnfreePredicate = pkg: pkgs.lib.getName pkg == "claude-code";
   };
+  agenix = pkgs.callPackage "${inputs.agenix-cli}/pkgs/agenix.nix" {};
+  # Stands for any FIDO2 token's credential stored in a secret's own header.
+  fido2Identity = pkgs.runCommand "fido2-hmac-identity" {} ''
+    ${pkgs.age-plugin-fido2-hmac}/bin/age-plugin-fido2-hmac -m > $out
+  '';
+  # agenix decrypting with whichever token is attached; age finds the plugin on PATH.
+  agenixFido2 = pkgs.writeShellScriptBin "agenix" ''
+    PATH=${pkgs.age-plugin-fido2-hmac}/bin:$PATH exec ${agenix}/bin/agenix --identity ${fido2Identity} "$@"
+  '';
 in
 {
   imports = [ ./bugs-b.nix ];
@@ -13,7 +22,8 @@ in
     act
     actionlint # GHA linter
     age
-    (pkgs.callPackage "${inputs.agenix-cli}/pkgs/agenix.nix" {})
+    age-plugin-fido2-hmac
+    agenixFido2
     ssh-to-age
     bench
     bun
