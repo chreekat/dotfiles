@@ -2,7 +2,7 @@ Taken from https://github.com/ryantm/agenix
 
 * Create a secret file:
 
-Add the filename to secrets.nix.
+Add the filename to agenix-rules.nix.
 
 Run @agenix -e new-secret.nix@
 
