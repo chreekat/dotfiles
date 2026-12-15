@@ -37,6 +37,8 @@
     ghcid.url = "github:chreekat/ghcid";
     # The Apache MPD stream for kuusi; see its README.
     laptop-mpd.url = "github:chreekat/laptop-mpd";
+    # Its own nixpkgs, not puny's: the package is built and tested on that pin.
+    polar-beeminder.url = "github:chreekat/polar-beeminder";
   };
 
   outputs = inputs@{ self, nixpkgs, nixpkgs-kuusi, nixpkgs-puny, disko, agenix, ... }:  {
@@ -74,11 +76,14 @@
     nixosConfigurations.puny = nixpkgs-puny.lib.nixosSystem {
       system = "x86_64-linux";
       modules = [
+        agenix.nixosModules.default
+        inputs.polar-beeminder.nixosModules.default
         ../mods/common.nix
         ../mods/igtest.nix
         ../mods/irc-bouncer.nix
         ../mods/nix-hygiene.nix
         ../mods/ntfy.nix
+        ../mods/polar-beeminder.nix
         ../mods/server-ssh.nix
         ../mods/server-www-fileserv.nix
         ../mods/syncthing.nix
