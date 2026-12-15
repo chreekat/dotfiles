@@ -10,4 +10,6 @@ in {
   "invoiceplane-db-passfile.age".publicKeys = [ me puny ];
   "snowdrift-gitlab-token.age".publicKeys = [ me honk ];
   "nix-cache-netrc.age".publicKeys = [ me kuusi ];
+  "polar-token.age".publicKeys = [ me puny ];
+  "beeminder-token.age".publicKeys = [ me puny ];
 }
