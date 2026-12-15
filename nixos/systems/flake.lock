@@ -327,11 +327,11 @@
         "nixpkgs": "nixpkgs_5"
       },
       "locked": {
-        "lastModified": 1797340761,
-        "narHash": "sha256-HPZ404+s8cl7UG+Hc15LsR4293FcapFtXc/7c9K7u4g=",
+        "lastModified": 1797342508,
+        "narHash": "sha256-UY2WSpqm6di+QojWatTPiiWT8GaQ4YT518oLnPtAwHQ=",
         "owner": "chreekat",
         "repo": "polar-beeminder",
-        "rev": "6a46b53d0c50557769edad9d3472d7df95f5f261",
+        "rev": "3a16b5fae9849aa350c9cbaa54305e87ef8db374",
         "type": "github"
       },
       "original": {
