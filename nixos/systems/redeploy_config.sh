@@ -2,7 +2,7 @@
 # shellcheck disable=SC2190
 old=(
     "puny"
-    /nix/store/bxhx5ggxcxkdck7gfw5mbvgywkc9wn3v-nixos-system-puny-26.05.20261105.c56a87d
+    /nix/store/21bqf0pq0q6af37mn2w4nfjjrvfykj9d-nixos-system-puny-26.11.20261214.58ac2f0
     "honk"
     /nix/store/wibvajvq8sq3n54iliv0jj1l4b2y32dd-nixos-system-honk-26.05.20261105.c56a87d
     "kuusi"

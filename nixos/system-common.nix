@@ -132,7 +132,6 @@ in
       kubectl
       kubectx
       minikube
-      metal-cli
       freerdp
       sops
     ];

@@ -1,8 +1,8 @@
 {
   inputs = {
-    nixpkgs.url = "https://channels.nixos.org/nixos-26.05/nixexprs.tar.zst";
-    nixpkgs-kuusi.url = "https://channels.nixos.org/nixos-26.05/nixexprs.tar.zst";
-    nixpkgs-puny.url = "https://channels.nixos.org/nixos-26.05/nixexprs.tar.zst";
+    nixpkgs.url = "https://channels.nixos.org/nixos-26.11/nixexprs.tar.zst";
+    nixpkgs-kuusi.url = "https://channels.nixos.org/nixos-26.11/nixexprs.tar.zst";
+    nixpkgs-puny.url = "https://channels.nixos.org/nixos-26.11/nixexprs.tar.zst";
     # For packages worth tracking ahead of stable (claude-code).
     nixpkgs-unstable.url = "https://channels.nixos.org/nixos-unstable/nixexprs.tar.zst";
     agenix = {
@@ -33,7 +33,6 @@
     # Locally developed, but pulled from origin rather than the checkouts in
     # ~/Projects so kuusi evaluates purely.
     hat.url = "github:chreekat/hat";
-    "4h".url = "github:chreekat/4h";
     ghcid.url = "github:chreekat/ghcid";
     # The Apache MPD stream for kuusi; see its README.
     laptop-mpd.url = "github:chreekat/laptop-mpd";
