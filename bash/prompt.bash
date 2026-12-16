@@ -25,15 +25,15 @@ __prompt_path() {
   {
   local cwd repo_paths=() path_parts=() p
 
-  cwd=$(pwd)
+  cwd=$PWD
 
-  # Traverse up the path, collecting git roots
+  # Traverse up the path, collecting git roots; each step strictly shortens p
   p="$cwd"
-  while [[ "$p" != "/" ]]; do
+  while [[ "$p" == */* ]]; do
     if [[ -d "$p/.git" || -f "$p/.git" ]]; then
       repo_paths=("$p" "${repo_paths[@]}")
     fi
-    p=$(dirname "$p")
+    p="${p%/*}"
   done
 
   # If no git roots, just return path
