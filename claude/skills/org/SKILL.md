@@ -43,7 +43,9 @@ events. Entering WAIT or OBE requires a logbook note explaining why.
 OBE records something that happened outside org and changed the context.
 Refinement inside org itself (a duplicate, an entry untangled or
 rewritten, a PROJ that turns out to be an area) is not an event: delete or
-rewrite the entry; git history keeps the old text.
+rewrite the entry; git history keeps the old text. A WAIT whose wait has
+ended is DONE, even when the answer was no ("JC won't drive it, I'll take
+it"); OBE is for a task that no longer makes sense.
 
 Heading shape:
 
