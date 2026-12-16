@@ -274,7 +274,10 @@ ask the user to save; `save-buffer` would otherwise save their
 half-finished edits along with yours. If the file on disk is newer,
 `(revert-buffer t t t)` it first. Only if the server is down, apply with
 `emacs --batch` (the user has `global-auto-revert-mode`, so their
-unmodified buffers pick up the change).
+unmodified buffers pick up the change). Elisp too long to quote inline
+can go in a scratchpad file run with `(load FILE)`; its first line must be
+`;;; -*- lexical-binding: t -*-`, or Emacs pops a *Warnings* window in the
+user's frame.
 
 Boundary, per user preference: mutations go through org-mode itself, never
 hand edits imitating what org would write. When inline elisp gets awkward,
