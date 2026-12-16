@@ -4,7 +4,7 @@ old=(
     "puny"
     /nix/store/21bqf0pq0q6af37mn2w4nfjjrvfykj9d-nixos-system-puny-26.11.20261214.58ac2f0
     "honk"
-    /nix/store/wibvajvq8sq3n54iliv0jj1l4b2y32dd-nixos-system-honk-26.05.20261105.c56a87d
+    /nix/store/69lzgn8k131fv5hg6wmw3b5p531dcv6x-nixos-system-honk-26.11.20261214.58ac2f0
     "kuusi"
     /nix/store/vhyi09z8rzm4xgbaqizdp0yzsaknkf7w-nixos-system-kuusi-26.05.20260823.a3b9886
 )
