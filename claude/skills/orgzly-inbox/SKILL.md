@@ -1,6 +1,6 @@
 ---
 name: orgzly-inbox
-description: Resolve an Orgzly sync conflict on the org inbox (Inbox.org). Use when the user says Orgzly reports a conflict, their inbox is "fucked"/out of sync between phone and desktop, or asks to fix/unfuck/merge the inbox.
+description: Resolve an Orgzly sync conflict on an org notebook (usually phone-inbox.org or Inbox.org). Use when the user says Orgzly reports a conflict, their inbox is "fucked"/out of sync between phone and desktop, or asks to fix/unfuck/merge the inbox.
 ---
 
 # Orgzly inbox conflict
@@ -13,6 +13,10 @@ itself is fine; the conflict lives only inside Orgzly.
 The fix: commit the desktop file and delete it, have Orgzly force-push its
 copy, merge the two by hand, and let the next sync settle. Git in the org
 files' repo holds the desktop side throughout, so nothing can be lost.
+
+Phone captures go to `phone-inbox.org`, so a conflict there usually comes
+from clearing it on the desktop while the phone captured. The steps below
+name `Inbox.org`; use whichever notebook Orgzly flags.
 
 Paths: `<org-dir>` and its git repo, found as the org skill describes; run git
 from the repo. Follow the org skill's landmines (never touch `*~`, `#*#`, or

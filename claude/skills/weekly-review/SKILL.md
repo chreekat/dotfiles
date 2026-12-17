@@ -44,11 +44,11 @@ user answers; apply in batches.
 
 ## Step notes
 
-- **Clear IN.** For each `Inbox.org` entry, look for an existing home first
-  (grep), then propose one. Email: process the inbox the Gmail connector
-  reaches (propose a capture per thread; archive once the user agrees). The
-  user clears their other inboxes by hand: hand off, and expect captures to
-  arrive while they work.
+- **Clear IN.** For each `Inbox.org` and `phone-inbox.org` entry, look for
+  an existing home first (grep), then propose one. Email: process the inbox
+  the Gmail connector reaches (propose a capture per thread; archive once
+  the user agrees). The user clears their other inboxes by hand: hand off,
+  and expect captures to arrive while they work.
 - **Duplicate sweep.** Start it in the background while the user clears
   inboxes.
 - **Reschedule.** List overdue and today's items; propose a spread over the

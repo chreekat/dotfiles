@@ -21,7 +21,8 @@ directory.
 
 | File | Role |
 |---|---|
-| `Inbox.org` | Capture inbox (mostly from Orgzly on phone). Unprocessed; entries are often bare `*` headings, no keyword. |
+| `Inbox.org` | Desktop capture inbox. Unprocessed; entries are often bare `*` headings, no keyword. |
+| `phone-inbox.org` | Phone capture inbox (Orgzly), same shape as `Inbox.org`. Kept apart so desktop edits to `Inbox.org` don't race Orgzly. |
 | `todos.org` | Main flat list of standalone `* TODO` entries. Default destination for new actionable items. |
 | `projects.org` | `* PROJ` trees, some with nested `** TODO` children. |
 | `Tickler.org` | Date-driven items: SCHEDULED/DEADLINE, often with repeaters. |
