@@ -40,6 +40,16 @@ in the current conversation.
   the branch; never route around it (HTTPS remotes, gh api, tokens, deploy
   keys).
 
+## Cloud sessions:
+- Never put "claude" in a branch name, even if the harness suggests a
+  `claude/...` prefix. Name the branch for the change.
+- Before the first commit, set the repo's git identity to me:
+  `git config user.name "Bryan Richter"` and
+  `git config user.email b@chreekat.net`.
+- Don't bother signing commits. If signing is configured but has no key,
+  commit unsigned (`git config commit.gpgsign false`) rather than working
+  around it.
+
 ## Dotfiles:
 - `~/.claude/` is not where my config lives. Its tracked parts (`CLAUDE.md`,
   `settings.json`, the guidance `.md` files, skills, ...) are symlinks into
