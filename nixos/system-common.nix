@@ -1,4 +1,4 @@
-{ lib, pkgs, inputs, ... }:
+{ lib, pkgs, ... }:
 
 let
   patchedExtracturl = pkgs.extract_url.overrideAttrs (old: {
@@ -143,20 +143,12 @@ in
 
   fonts = {
     packages = [
-      pkgs.FSD-Emoji-font
-      pkgs.pragmataPro-font
       pkgs.fira-mono
       pkgs.noto-fonts-color-emoji
       pkgs.noto-fonts
       pkgs.siji
       pkgs.comic-neue
     ];
-    fontconfig.defaultFonts = {
-      monospace = [ "PragmataPro Mono" ];
-      emoji = [
-        "FSD Emoji"
-      ];
-    };
   };
 
   hardware = {
@@ -180,9 +172,6 @@ in
   # Sorry, RMS
   nixpkgs.config.allowUnfreePredicate = pkg: builtins.elem (lib.getName pkg) [
     "slack" "steam" "steam-unwrapped" "claude-code" "codex"
-  ];
-  nixpkgs.overlays = [
-    (import inputs.nonfree-fonts)
   ];
 
   ## Configure programs.

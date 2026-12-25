@@ -19,12 +19,6 @@
       url = "github:nix-community/disko";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    # Submodule contents are invisible to flake evaluation, so the fonts come
-    # in as an input rather than as ../overlays/nonfree-fonts.
-    nonfree-fonts = {
-      url = "git+ssh://git@git.sr.ht/~chreekat/nonfree-fonts";
-      flake = false;
-    };
     # 'b', the bug tracker.
     losh-t = {
       url = "github:sjl/t";
@@ -58,6 +52,7 @@
         ../mods/local-packages.nix
         ../mods/logitech-receiver.nix
         ../mods/laptop.nix
+        ../mods/nonfree-fonts.nix
         ../mods/p4.nix
         ../mods/security-key.nix
         ../mods/server-ssh.nix

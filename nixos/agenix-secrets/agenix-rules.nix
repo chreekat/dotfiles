@@ -7,7 +7,12 @@ let
   puny = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIGjIGzKJTTm/65YzV3q9dHKKGZWjj8l6+C1WWVCZpanu";
   kuusi = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIE63xsujtl0OVM+7mnXnrKGGE2m5B5lRr+NXvbEEnMkb";
 
-in {
+  fontRules = builtins.listToAttrs (map (name: {
+    name = "nonfree-fonts/${name}.age";
+    value.publicKeys = me ++ [ kuusi ];
+  }) (import ./nonfree-fonts.nix));
+
+in fontRules // {
   "synapse-secrets-config.yaml.age".publicKeys = me ++ [ honk ];
   "synapse-signing-key.age".publicKeys = me ++ [ honk ];
   "invoiceplane-db-passfile.age".publicKeys = me ++ [ puny ];

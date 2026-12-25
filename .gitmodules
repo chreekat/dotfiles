@@ -89,9 +89,6 @@
 [submodule "vim/pack/start/start/papercolor-theme"]
 	path = vim/pack/start/start/papercolor-theme
 	url = git@github.com:NLKNguyen/papercolor-theme
-[submodule "nixos/PragmataPro0.829"]
-	path = nixos/overlays/nonfree-fonts
-	url = git@git.sr.ht:~chreekat/nonfree-fonts
 [submodule "vim/pack/start/start/vim-svelte"]
 	path = vim/pack/start/start/vim-svelte
 	url = https://github.com/evanleck/vim-svelte

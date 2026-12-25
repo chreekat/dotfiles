@@ -272,22 +272,6 @@
         "type": "github"
       }
     },
-    "nonfree-fonts": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1760959139,
-        "narHash": "sha256-bNTsAsRTV44FeMO0AMhwhPTJiIb06iJp8Z5an3Qtisk=",
-        "ref": "refs/heads/master",
-        "rev": "d65d13b9f740c253e64867b3fc13b289045bb0ca",
-        "revCount": 4,
-        "type": "git",
-        "url": "ssh://git@git.sr.ht/~chreekat/nonfree-fonts"
-      },
-      "original": {
-        "type": "git",
-        "url": "ssh://git@git.sr.ht/~chreekat/nonfree-fonts"
-      }
-    },
     "polar-beeminder": {
       "inputs": {
         "nixpkgs": "nixpkgs_4"
@@ -319,7 +303,6 @@
         "nixpkgs-kuusi": "nixpkgs-kuusi",
         "nixpkgs-puny": "nixpkgs-puny",
         "nixpkgs-unstable": "nixpkgs-unstable",
-        "nonfree-fonts": "nonfree-fonts",
         "polar-beeminder": "polar-beeminder"
       }
     },
