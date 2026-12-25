@@ -115,11 +115,11 @@
         "tmux-src": "tmux-src"
       },
       "locked": {
-        "lastModified": 1797332639,
-        "narHash": "sha256-6DrYLdOPVR/BZJt1cmzVeZtBPZobd/Ai/OiwOWqkiqM=",
+        "lastModified": 1797611370,
+        "narHash": "sha256-VHzrnWJm5muWuILPEDOouk10iEOavpg8GgWiwjKKddM=",
         "owner": "chreekat",
         "repo": "hat",
-        "rev": "e3608340974fcccd2abe2d4bbd457bba2b240e20",
+        "rev": "9e6600e3091ca670f1b57b8e4f2bebc1b52d3fa0",
         "type": "github"
       },
       "original": {
@@ -190,11 +190,11 @@
     },
     "nixpkgs-kuusi": {
       "locked": {
-        "lastModified": 1797243615,
-        "narHash": "sha256-5iNoC53gzONtiKbsxHUvdIbzsE0UNRlivtGxvkfwNRM=",
-        "rev": "58ac2f0e900fb9d4929b18f4e4c5864aeabeb978",
+        "lastModified": 1797992934,
+        "narHash": "sha256-NFeUcyPREt8VF1JirGRXZF73xicuJQI7wCI4wKI9Z5I=",
+        "rev": "a70507a5bf7d2cf17e49402ec3da4471a4d2867d",
         "type": "tarball",
-        "url": "https://releases.nixos.org/nixos/26.11/nixos-26.11.2553.58ac2f0e900f/nixexprs.tar.zst"
+        "url": "https://releases.nixos.org/nixos/26.11/nixos-26.11.3468.a70507a5bf7d/nixexprs.tar.zst"
       },
       "original": {
         "type": "tarball",

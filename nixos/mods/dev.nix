@@ -25,7 +25,7 @@ in
     age-plugin-fido2-hmac
     agenixFido2
     ssh-to-age
-    bench
+    #bench # borken on  26.11
     bun
     beekeeper-studio
     cachix

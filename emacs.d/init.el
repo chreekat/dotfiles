@@ -246,8 +246,8 @@ a project moving, not what block it."
        (tags-todo "-secondary/PROJ"
                   ((org-agenda-overriding-header "Active projects")
                    (org-agenda-skip-function
-                    '(org-agenda-skip-subtree-if
-                      'notregexp "^\\*+ \\(TODO\\|WAIT\\) "))
+                    '(org-agenda-skip-subtree-if 'notregexp
+                                                 "^\\*+ \\(TODO\\|WAIT\\) "))
                    (org-agenda-sorting-strategy '(priority-down))))))))
  '(org-agenda-files
    '("/home/b/Syncthing/PhoneFiles/org/archive/2025-archive.org"
@@ -290,7 +290,7 @@ a project moving, not what block it."
      ("WAIT" :foreground "goldenrod" :weight normal)))
  '(org-todo-keywords
    '((type "TODO(t)" "PROJ(p)" "WAIT(w@/!)" "|" "DONE(!)" "OBE(@)")))
- '(package-selected-packages nil))
+ '(package-selected-packages '(htmlize org-edna ws-butler)))
 (custom-set-faces
  ;; custom-set-faces was added by Custom.
  ;; If you edit it by hand, you could mess it up, so be careful.
